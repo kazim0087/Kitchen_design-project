@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Luxury Modular Kitchen Designer in Lucknow - Custom modular kitchens, premium interiors, modern designs. Visit us near you!">
+<meta name="keywords" content="modular kitchen Lucknow, kitchen designer near me, modular kitchen design, kitchen renovation">
+<title>KitchenCraft Studio | Luxury Modular Kitchens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --cream: #FAF7F2;
+    --dark: #1A1209;
+    --dark2: #2C2010;
+    --text: #3D2E10;
+    --muted: #7A6A52;
+    --white: #FFFFFF;
+    --border: rgba(201,168,76,0.25);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* ---- NAV ---- */
+  nav {
+    position: fixed; top: 0; width: 100%; z-index: 1000;
+    background: rgba(26,18,9,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 72px;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 22px; font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .logo span { color: var(--white); }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none; font-size: 14px; font-weight: 400;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--gold);
+    color: var(--dark) !important;
+    padding: 10px 22px;
+    border-radius: 4px;
+    font-weight: 500 !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--dark) !important; }
+
+  /* ---- HERO ---- */
+  .hero {
+    height: 100vh; min-height: 640px;
+    background: linear-gradient(135deg, #1A1209 0%, #2C2010 50%, #1A1209 100%);
+    display: flex; align-items: center;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-content { padding: 0 8%; max-width: 780px; position: relative; z-index: 1; }
+  .hero-badge {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 11px; letter-spacing: 3px;
+    padding: 6px 18px; border-radius: 2px;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 80px);
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+  .hero h1 em { color: var(--gold); font-style: normal; display: block; }
+  .hero p {
+    font-size: 18px; color: rgba(255,255,255,0.65);
+    font-weight: 300; line-height: 1.7;
+    margin-bottom: 44px; max-width: 520px;
+  }
+  .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--dark);
+    padding: 16px 36px; border-radius: 4px;
+    font-weight: 500; font-size: 15px;
+    text-decoration: none; border: none; cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-outline {
+    border: 1.5px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    padding: 16px 36px; border-radius: 4px;
+    font-weight: 400; font-size: 15px;
+    text-decoration: none;
+    transition: border-color 0.2s, transform 0.15s;
+    display: inline-block;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+  .hero-stats {
+    position: absolute; bottom: 48px; right: 8%;
+    display: flex; gap: 48px;
+  }
+  .stat { text-align: center; }
+  .stat-num { font-family: 'Playfair Display', serif; font-size: 36px; color: var(--gold); font-weight: 700; }
+  .stat-label { font-size: 12px; color: rgba(255,255,255,0.5); letter-spacing: 1px; text-transform: uppercase; }
+  .scroll-hint {
+    position: absolute; bottom: 32px; left: 50%;
+    transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+  }
+  .scroll-hint span { font-size: 11px; color: rgba(255,255,255,0.4); letter-spacing: 2px; text-transform: uppercase; }
+  .scroll-line {
+    width: 1px; height: 48px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+
+  /* ---- SECTION COMMONS ---- */
+  section { padding: 100px 8%; }
+  .section-tag {
+    font-size: 11px; letter-spacing: 3px;
+    color: var(--gold); text-transform: uppercase;
+    margin-bottom: 12px; display: block;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 700; line-height: 1.15;
+    color: var(--dark);
+    margin-bottom: 16px;
+  }
+  .section-sub {
+    font-size: 16px; color: var(--muted);
+    font-weight: 300; line-height: 1.7;
+    max-width: 580px;
+  }
+  .section-head { margin-bottom: 60px; }
+
+  /* ---- SERVICES ---- */
+  .services { background: var(--white); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2px;
+  }
+  .service-card {
+    padding: 48px 36px;
+    border: 1px solid var(--border);
+    background: var(--cream);
+    position: relative; overflow: hidden;
+    transition: background 0.3s;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0;
+    width: 3px; height: 0;
+    background: var(--gold);
+    transition: height 0.4s ease;
+  }
+  .service-card:hover::before { height: 100%; }
+  .service-card:hover { background: var(--white); }
+  .service-icon {
+    font-size: 36px; margin-bottom: 20px;
+  }
+  .service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px; margin-bottom: 12px; color: var(--dark);
+  }
+  .service-card p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+
+  /* ---- GALLERY ---- */
+  .gallery { background: var(--cream); }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 280px 280px;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+  .gallery-item {
+    position: relative; overflow: hidden;
+    border-radius: 4px; cursor: pointer;
+    background: #D4BF9A;
+  }
+  .gallery-item:first-child { grid-row: span 2; }
+  .gallery-img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+    display: block;
+  }
+  .gallery-placeholder {
+    width: 100%; height: 100%;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    gap: 12px; background: var(--dark2);
+  }
+  .gallery-placeholder span { font-size: 40px; opacity: 0.5; }
+  .gallery-placeholder p { font-size: 13px; color: rgba(255,255,255,0.5); text-align: center; line-height: 1.5; padding: 0 16px; }
+  .gallery-item:hover .gallery-img { transform: scale(1.06); }
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(26,18,9,0.85) 0%, transparent 50%);
+    opacity: 0; transition: opacity 0.3s;
+    display: flex; align-items: flex-end;
+    padding: 24px;
+  }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-label {
+    color: var(--white); font-family: 'Playfair Display', serif;
+    font-size: 18px;
+  }
+  .gallery-label small { display: block; font-family: 'DM Sans', sans-serif; font-size: 12px; color: var(--gold); font-weight: 300; }
+
+  /* Upload Section */
+  .upload-zone {
+    border: 2px dashed var(--border);
+    border-radius: 8px; padding: 48px;
+    text-align: center; cursor: pointer;
+    transition: border-color 0.3s, background 0.3s;
+    background: var(--white);
+  }
+  .upload-zone:hover, .upload-zone.drag-over {
+    border-color: var(--gold);
+    background: rgba(201,168,76,0.04);
+  }
+  .upload-icon { font-size: 48px; margin-bottom: 16px; }
+  .upload-zone h3 { font-family: 'Playfair Display', serif; font-size: 20px; margin-bottom: 8px; }
+  .upload-zone p { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+  #fileInput { display: none; }
+  .upload-preview {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px; margin-top: 24px;
+  }
+  .preview-item {
+    position: relative; aspect-ratio: 1;
+    border-radius: 4px; overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .preview-item img { width: 100%; height: 100%; object-fit: cover; }
+  .preview-remove {
+    position: absolute; top: 6px; right: 6px;
+    background: rgba(26,18,9,0.8);
+    color: var(--white); border: none; cursor: pointer;
+    width: 24px; height: 24px; border-radius: 50%;
+    font-size: 14px; display: flex; align-items: center; justify-content: center;
+  }
+
+  /* ---- PROCESS ---- */
+  .process { background: var(--dark); }
+  .process .section-title { color: var(--white); }
+  .process .section-tag { color: var(--gold); }
+  .process .section-sub { color: rgba(255,255,255,0.5); }
+  .process-steps {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0; position: relative;
+  }
+  .process-steps::before {
+    content: ''; position: absolute;
+    top: 36px; left: 0; right: 0; height: 1px;
+    background: linear-gradient(to right, var(--gold) 0%, rgba(201,168,76,0.1) 100%);
+  }
+  .process-step { padding: 0 32px 0 0; }
+  .step-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px; color: var(--gold); font-weight: 900;
+    opacity: 0.25; display: block; margin-bottom: 48px;
+  }
+  .process-step h3 { color: var(--white); font-size: 18px; margin-bottom: 12px; font-family: 'Playfair Display', serif; }
+  .process-step p { color: rgba(255,255,255,0.45); font-size: 14px; line-height: 1.7; }
+
+  /* ---- LOCATION ---- */
+  .location { background: var(--white); }
+  .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  .map-container {
+    border-radius: 8px; overflow: hidden;
+    border: 1px solid var(--border);
+    height: 420px;
+  }
+  .map-container iframe { width: 100%; height: 100%; border: none; }
+  .location-info h3 { font-family: 'Playfair Display', serif; font-size: 28px; margin-bottom: 32px; }
+  .info-item {
+    display: flex; gap: 16px; margin-bottom: 28px;
+    padding-bottom: 28px; border-bottom: 1px solid var(--border);
+  }
+  .info-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .info-icon {
+    width: 44px; height: 44px; border-radius: 4px;
+    background: rgba(201,168,76,0.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0;
+  }
+  .info-item h4 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--gold); margin-bottom: 4px; }
+  .info-item p { font-size: 15px; color: var(--text); line-height: 1.6; }
+
+  /* ---- NEAR ME ---- */
+  .near-me { background: var(--cream); }
+  .near-me-box {
+    background: var(--dark);
+    border-radius: 12px; padding: 64px;
+    text-align: center; position: relative; overflow: hidden;
+  }
+  .near-me-box::before {
+    content: '';
+    position: absolute; top: -60px; right: -60px;
+    width: 240px; height: 240px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
+  }
+  .near-me-box .section-title { color: var(--white); }
+  .near-me-box p { color: rgba(255,255,255,0.55); font-size: 16px; margin: 16px auto 40px; max-width: 500px; line-height: 1.7; }
+  .gmaps-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--gold); color: var(--dark);
+    padding: 16px 36px; border-radius: 4px;
+    font-weight: 500; font-size: 15px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .gmaps-btn:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .near-me-features {
+    display: flex; justify-content: center; gap: 48px;
+    margin-top: 48px; flex-wrap: wrap;
+  }
+  .nf-item { text-align: center; }
+  .nf-item span { font-size: 28px; display: block; margin-bottom: 8px; }
+  .nf-item p { font-size: 13px; color: rgba(255,255,255,0.45); }
+
+  /* ---- TESTIMONIALS ---- */
+  .testimonials { background: var(--white); }
+  .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .testi-card {
+    padding: 36px; border: 1px solid var(--border); border-radius: 8px;
+    background: var(--cream); position: relative;
+  }
+  .testi-card::before {
+    content: '"';
+    font-family: 'Playfair Display', serif;
+    font-size: 80px; color: var(--gold); opacity: 0.15;
+    position: absolute; top: 12px; left: 28px;
+    line-height: 1;
+  }
+  .stars { color: var(--gold); font-size: 14px; margin-bottom: 16px; }
+  .testi-card p { font-size: 15px; line-height: 1.7; color: var(--text); margin-bottom: 24px; position: relative; z-index: 1; }
+  .testi-author { display: flex; align-items: center; gap: 12px; }
+  .testi-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--dark2); display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-weight: 700; font-size: 16px;
+  }
+  .testi-author h4 { font-size: 14px; font-weight: 500; }
+  .testi-author p { font-size: 12px; color: var(--muted); margin: 0; }
+
+  /* ---- CONTACT ---- */
+  .contact { background: var(--dark); }
+  .contact .section-title { color: var(--white); }
+  .contact .section-tag { color: var(--gold); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 80px; align-items: start; }
+  .contact-form { display: flex; flex-direction: column; gap: 16px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,168,76,0.2);
+    color: var(--white); padding: 14px 18px;
+    border-radius: 4px; font-family: 'DM Sans', sans-serif;
+    font-size: 14px; transition: border-color 0.2s;
+    width: 100%;
+  }
+  .contact-form input::placeholder,
+  .contact-form textarea::placeholder { color: rgba(255,255,255,0.3); }
+  .contact-form input:focus,
+  .contact-form textarea:focus { outline: none; border-color: var(--gold); }
+  .contact-form textarea { resize: vertical; min-height: 120px; }
+  .contact-form select option { background: var(--dark2); }
+  .contact-info-block p { color: rgba(255,255,255,0.5); font-size: 16px; line-height: 1.7; margin-bottom: 36px; }
+  .whatsapp-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: #25D366; color: var(--white);
+    padding: 14px 28px; border-radius: 4px;
+    font-weight: 500; font-size: 15px;
+    text-decoration: none; margin-top: 8px;
+    transition: opacity 0.2s;
+  }
+  .whatsapp-btn:hover { opacity: 0.85; }
+
+  /* ---- FOOTER ---- */
+  footer {
+    background: #0D0905;
+    padding: 48px 8%;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 24px;
+    border-top: 1px solid var(--border);
+  }
+  footer .logo { font-size: 18px; }
+  footer p { color: rgba(255,255,255,0.3); font-size: 13px; }
+  .footer-links { display: flex; gap: 24px; }
+  .footer-links a { color: rgba(255,255,255,0.3); font-size: 13px; text-decoration: none; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--gold); }
+
+  /* ---- MODAL ---- */
+  .modal-overlay {
+    display: none; position: fixed; inset: 0; z-index: 2000;
+    background: rgba(0,0,0,0.9); align-items: center; justify-content: center;
+  }
+  .modal-overlay.active { display: flex; }
+  .modal-img { max-width: 90vw; max-height: 90vh; border-radius: 4px; }
+  .modal-close {
+    position: absolute; top: 24px; right: 32px;
+    color: var(--white); font-size: 36px; cursor: pointer; background: none; border: none;
+    opacity: 0.7; transition: opacity 0.2s;
+  }
+  .modal-close:hover { opacity: 1; }
+
+  /* ---- SUCCESS TOAST ---- */
+  .toast {
+    position: fixed; bottom: 32px; right: 32px;
+    background: var(--dark2); border: 1px solid var(--gold);
+    color: var(--white); padding: 16px 24px; border-radius: 8px;
+    font-size: 14px; z-index: 3000;
+    transform: translateY(20px); opacity: 0;
+    transition: transform 0.3s, opacity 0.3s;
+  }
+  .toast.show { transform: translateY(0); opacity: 1; }
+
+  /* ---- HAMBURGER MOBILE ---- */
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+  .hamburger span { width: 24px; height: 2px; background: var(--white); transition: all 0.3s; border-radius: 2px; }
+
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-stats { display: none; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .gallery-item:first-child { grid-row: span 1; grid-column: span 2; }
+    .location-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .near-me-box { padding: 40px 24px; }
+    section { padding: 72px 6%; }
+    .process-steps::before { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Kitchen<span>Craft</span> Studio</div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#location">Our Office</a></li>
+    <li><a href="#contact" class="nav-cta">Free Consultation</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="hero-badge">✦ Lucknow's Premium Kitchen Studio</div>
+    <h1>
+      Your Dream Kitchen,
+      <em>Perfectly Crafted</em>
+    </h1>
+    <p>Luxury modular kitchens designed with precision, built with quality, delivered on time. Transform your space into a culinary masterpiece.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">📞 Free Design Consultation</a>
+      <a href="#gallery" class="btn-outline">View Our Work →</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">500+</div>
+      <div class="stat-label">Kitchens Built</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">12+</div>
+      <div class="stat-label">Years Experience</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">98%</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-head">
+    <span class="section-tag">What We Offer</span>
+    <h2 class="section-title">Complete Kitchen Solutions</h2>
+    <p class="section-sub">From design consultation to final installation — we handle everything with expert craftsmanship.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>Modular Kitchen Design</h3>
+      <p>Custom modular kitchen layouts tailored to your space, style, and budget. L-shape, U-shape, Parallel — all designs available.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✨</div>
+      <h3>Premium Wardrobes</h3>
+      <p>Sliding, hinged, and walk-in wardrobe solutions with premium hardware and elegant finishes that complement your home.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🛋️</div>
+      <h3>Interior Design</h3>
+      <p>Complete interior design services for living rooms, bedrooms, and office spaces with 3D visualization before work begins.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <h3>Installation & Fitting</h3>
+      <p>Expert installation by trained technicians with on-time delivery guaranteed. Post-installation support included.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎨</div>
+      <h3>3D Design Preview</h3>
+      <p>See your dream kitchen before it's built. Photo-realistic 3D renders so you can approve every detail before production starts.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🛡️</div>
+      <h3>5-Year Warranty</h3>
+      <p>Every kitchen comes with a comprehensive 5-year warranty covering hardware, fittings, and structural integrity.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-head">
+    <span class="section-tag">Our Portfolio</span>
+    <h2 class="section-title">Kitchens We've Crafted</h2>
+    <p class="section-sub">Browse our latest projects across Lucknow — each one uniquely designed for the family that lives there.</p>
+  </div>
+
+  <div class="gallery-grid" id="mainGallery">
+    <div class="gallery-item" onclick="openModal(this)">
+      <div class="gallery-placeholder">
+        <span>🍽️</span>
+        <p>Modern L-Shape Kitchen<br><small>Add your photo here</small></p>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-label">Modern L-Shape<small>Gomti Nagar, Lucknow</small></div>
+      </div>
+    </div>
+    <div class="gallery-item" onclick="openModal(this)">
+      <div class="gallery-placeholder">
+        <span>⚪</span>
+        <p>White Minimalist Kitchen</p>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-label">White Minimalist<small>Hazratganj, Lucknow</small></div>
+      </div>
+    </div>
+    <div class="gallery-item" onclick="openModal(this)">
+      <div class="gallery-placeholder">
+        <span>🟤</span>
+        <p>Walnut Finish Modular</p>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-label">Walnut Finish<small>Aliganj, Lucknow</small></div>
+      </div>
+    </div>
+    <div class="gallery-item" onclick="openModal(this)">
+      <div class="gallery-placeholder">
+        <span>🔵</span>
+        <p>Navy Blue Island Kitchen</p>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-label">Navy Island<small>Indira Nagar, Lucknow</small></div>
+      </div>
+    </div>
+    <div class="gallery-item" onclick="openModal(this)">
+      <div class="gallery-placeholder">
+        <span>🟡</span>
+        <p>Golden Oak Parallel Kitchen</p>
+      </div>
+      <div class="gallery-overlay">
+        <div class="gallery-label">Golden Oak<small>Mahanagar, Lucknow</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- UPLOAD ZONE -->
+  <div style="margin-top: 60px;">
+    <h3 style="font-family:'Playfair Display',serif; font-size:24px; margin-bottom:8px;">📸 Upload Your Kitchen Photos</h3>
+    <p style="color:var(--muted); margin-bottom:24px; font-size:15px;">Share your existing kitchen or inspiration images to get a customized design quote</p>
+    <div class="upload-zone" id="uploadZone" onclick="document.getElementById('fileInput').click()">
+      <div class="upload-icon">☁️</div>
+      <h3>Drag & Drop or Click to Upload</h3>
+      <p>Share your kitchen space photos, inspiration images, or floor plan<br>Accepts: JPG, PNG, WEBP (Max 10MB each)</p>
+      <button class="btn-primary" onclick="event.stopPropagation(); document.getElementById('fileInput').click()">Choose Photos</button>
+      <input type="file" id="fileInput" multiple accept="image/*" onchange="handleFiles(this.files)">
+    </div>
+    <div class="upload-preview" id="uploadPreview"></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="section-head">
+    <span class="section-tag">How It Works</span>
+    <h2 class="section-title" style="color:var(--white)">From Dream to Reality</h2>
+    <p class="section-sub" style="color:rgba(255,255,255,0.45)">A simple 4-step process that ensures your kitchen is exactly what you imagined.</p>
+  </div>
+  <div class="process-steps">
+    <div class="process-step">
+      <span class="step-num">01</span>
+      <h3>Free Consultation</h3>
+      <p>Visit our studio or call us. Our designer will understand your requirements, space dimensions, and budget.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">02</span>
+      <h3>3D Design Approval</h3>
+      <p>Receive a photo-realistic 3D render of your kitchen within 48 hours. Make changes until you're 100% happy.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">03</span>
+      <h3>Manufacturing</h3>
+      <p>Your kitchen is crafted in our state-of-the-art facility using premium materials and precision machinery.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">04</span>
+      <h3>Installation & Handover</h3>
+      <p>Expert installation within the promised timeline. We clean up and hand over your dream kitchen — warranty included.</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEAR ME / GOOGLE -->
+<section class="near-me" id="nearme">
+  <div class="near-me-box">
+    <span class="section-tag" style="color:var(--gold)">Find Us Near You</span>
+    <h2 class="section-title" style="color:var(--white)">Find Us on Google Maps</h2>
+    <p>Searching for "modular kitchen near me"? We're right here in Lucknow! Click below to see our location, read 500+ reviews, and get directions directly to our showroom.</p>
+    <a href="https://www.google.com/maps/search/modular+kitchen+designer+lucknow" target="_blank" class="gmaps-btn">
+      📍 View on Google Maps
+    </a>
+    <div class="near-me-features">
+      <div class="nf-item"><span>⭐</span><p>4.9 Google Rating</p></div>
+      <div class="nf-item"><span>💬</span><p>500+ Reviews</p></div>
+      <div class="nf-item"><span>🚗</span><p>Free Parking</p></div>
+      <div class="nf-item"><span>📅</span><p>Open 7 Days</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="section-head">
+    <span class="section-tag">Visit Our Showroom</span>
+    <h2 class="section-title">Our Office Location</h2>
+    <p class="section-sub">Come see our display kitchens in person. Our showroom is open 7 days a week — no appointment needed.</p>
+  </div>
+  <div class="location-grid">
+    <div class="map-container">
+      <!-- Replace src with your actual Google Maps embed link -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.9178012637!2d80.9318637!3d26.8467173!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd991f32b16b%3A0x93ccba8909978be7!2sHazratganj%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1715000000000!5m2!1sen!2sin"
+        allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+    <div class="location-info">
+      <h3>KitchenCraft Studio — Lucknow</h3>
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div>
+          <h4>Address</h4>
+          <p>Shop No. 12, Kitchen Design Hub,<br>Near Hazratganj Chowk,<br>Lucknow, UP — 226001</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">📞</div>
+        <div>
+          <h4>Phone / WhatsApp</h4>
+          <p><a href="tel:+919876543210" style="color:var(--text); text-decoration:none;">+91 98765 43210</a><br>
+          <a href="tel:+919876543211" style="color:var(--text); text-decoration:none;">+91 98765 43211</a></p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🕐</div>
+        <div>
+          <h4>Working Hours</h4>
+          <p>Monday – Saturday: 10:00 AM – 8:00 PM<br>Sunday: 11:00 AM – 6:00 PM</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">✉️</div>
+        <div>
+          <h4>Email</h4>
+          <p><a href="mailto:hello@kitchencraftstudio.in" style="color:var(--gold); text-decoration:none;">hello@kitchencraftstudio.in</a></p>
+        </div>
+      </div>
+      <div style="margin-top: 28px; display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="https://www.google.com/maps/search/modular+kitchen+lucknow" target="_blank" class="btn-primary">📍 Get Directions</a>
+        <a href="https://wa.me/919876543210?text=Hi! I'd like a free kitchen design consultation." target="_blank" class="whatsapp-btn">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-head">
+    <span class="section-tag">Client Stories</span>
+    <h2 class="section-title">What Our Clients Say</h2>
+    <p class="section-sub">Real feedback from homeowners across Lucknow who trusted us with their kitchens.</p>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>KitchenCraft transformed our old kitchen into a beautiful, functional space. The 3D design preview was amazing — we could see exactly how it would look before any work started. Highly recommend!</p>
+      <div class="testi-author">
+        <div class="testi-avatar">RS</div>
+        <div>
+          <h4>Rahul Sharma</h4>
+          <p>Gomti Nagar, Lucknow</p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>Professional team, on-time delivery, and the quality is outstanding. They installed our modular kitchen in just 3 days. The white acrylic finish looks stunning. Worth every rupee!</p>
+      <div class="testi-author">
+        <div class="testi-avatar">PV</div>
+        <div>
+          <h4>Priya Verma</h4>
+          <p>Aliganj, Lucknow</p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p>I was searching "kitchen designer near me" and found KitchenCraft. Best decision ever! Their team understood our budget constraints and still delivered a premium-looking kitchen. Excellent service!</p>
+      <div class="testi-author">
+        <div class="testi-avatar">AM</div>
+        <div>
+          <h4>Anita Mishra</h4>
+          <p>Indira Nagar, Lucknow</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-grid">
+    <div class="contact-info-block">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title" style="color:var(--white)">Book Your Free Consultation</h2>
+      <p>Fill the form or WhatsApp us directly. Our design expert will contact you within 2 hours to schedule a visit or video call.</p>
+      <div style="margin-top:24px;">
+        <p style="color:rgba(255,255,255,0.7); font-size:14px; margin-bottom:8px;">📞 Call / WhatsApp:</p>
+        <p style="color:var(--gold); font-size:22px; font-family:'Playfair Display',serif;">+91 98765 43210</p>
+      </div>
+      <a href="https://wa.me/919876543210?text=Hi! I want a free modular kitchen design consultation." target="_blank" class="whatsapp-btn" style="margin-top:24px;">
+        💬 Chat on WhatsApp
+      </a>
+    </div>
+    <form class="contact-form" onsubmit="submitForm(event)">
+      <div class="form-row">
+        <input type="text" placeholder="Your Full Name" required>
+        <input type="tel" placeholder="Mobile Number" required>
+      </div>
+      <input type="email" placeholder="Email Address">
+      <select required>
+        <option value="" disabled selected>Select Service Needed</option>
+        <option>Modular Kitchen</option>
+        <option>Wardrobe Design</option>
+        <option>Full Interior Design</option>
+        <option>Kitchen Renovation</option>
+        <option>3D Design Only</option>
+      </select>
+      <div class="form-row">
+        <input type="text" placeholder="Your Area / Locality">
+        <input type="text" placeholder="Budget Range (e.g. 1-3 Lakh)">
+      </div>
+      <textarea placeholder="Tell us about your project — room size, style preferences, special requirements..."></textarea>
+      <button type="submit" class="btn-primary" style="width:100%; padding:18px; font-size:16px;">
+        🚀 Send Inquiry — Get Free Quote
+      </button>
+      <p style="font-size:12px; color:rgba(255,255,255,0.25); text-align:center;">
+        We typically respond within 2 hours ⚡
+      </p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo">Kitchen<span>Craft</span> Studio</div>
+  <p>© 2025 KitchenCraft Studio, Lucknow. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeModal()">
+  <button class="modal-close" onclick="closeModal()">×</button>
+  <img class="modal-img" id="modalImg" src="" alt="Kitchen Preview">
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✅ Form submitted! We'll call you within 2 hours.</div>
+
+<script>
+// DRAG & DROP
+const zone = document.getElementById('uploadZone');
+zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('drag-over'); });
+zone.addEventListener('dragleave', () => zone.classList.remove('drag-over'));
+zone.addEventListener('drop', e => {
+  e.preventDefault();
+  zone.classList.remove('drag-over');
+  handleFiles(e.dataTransfer.files);
+});
+
+function handleFiles(files) {
+  const preview = document.getElementById('uploadPreview');
+  Array.from(files).forEach(file => {
+    if (!file.type.startsWith('image/')) return;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const div = document.createElement('div');
+      div.className = 'preview-item';
+      div.innerHTML = `
+        <img src="${e.target.result}" alt="Uploaded kitchen photo">
+        <button class="preview-remove" onclick="this.parentElement.remove()">×</button>
+      `;
+      preview.appendChild(div);
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+// MODAL
+function openModal(item) {
+  const img = item.querySelector('img');
+  if (img) {
+    document.getElementById('modalImg').src = img.src;
+    document.getElementById('modal').classList.add('active');
+  }
+}
+function closeModal() { document.getElementById('modal').classList.remove('active'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+// FORM SUBMIT
+function submitForm(e) {
+  e.preventDefault();
+  const toast = document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 4000);
+  e.target.reset();
+}
+
+// MOBILE MENU
+function toggleMenu() {
+  const links = document.querySelector('.nav-links');
+  links.style.display = links.style.display === 'flex' ? 'none' : 'flex';
+  links.style.flexDirection = 'column';
+  links.style.position = 'fixed';
+  links.style.top = '72px';
+  links.style.left = '0';
+  links.style.right = '0';
+  links.style.background = '#1A1209';
+  links.style.padding = '24px';
+  links.style.gap = '20px';
+  links.style.borderBottom = '1px solid rgba(201,168,76,0.2)';
+}
+
+// NAV SMOOTH
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+    const links = document.querySelector('.nav-links');
+    if (window.innerWidth < 900) links.style.display = 'none';
+  });
+});
+</script>
+
+</body>
+</html>
